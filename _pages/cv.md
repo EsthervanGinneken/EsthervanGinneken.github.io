@@ -11,36 +11,21 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Criminology, University of Cambridge, 2014
+* M.Phil in Criminology, University of Cambridge, 2010
+* BA in Liberal Arts & Sciences (summa cum laude), University College Utrecht, 2009 
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2023 - current: Associate Professor in Criminology
+  * Leiden University, the Netherlands
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* 2016 - 2023: Assistant Professor in Criminology
+  * Leiden University, the Netherlands
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* 2013 - 2016: Lecturer in Criminology
+  * Liverpool Hope University, United Kingdom
   
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
